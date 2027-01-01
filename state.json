@@ -15,7 +15,7 @@
     "currentPrice": 0,
     "prevPrice": 0,
     "promo": null,
-    "lastChecked": "2026-12-31T15:53:46.751Z"
+    "lastChecked": "2027-01-01T16:15:13.537Z"
   },
   "mfadel": {
     "id": "mfadel",
@@ -24,7 +24,7 @@
     "currentPrice": 0,
     "prevPrice": 0,
     "promo": null,
-    "lastChecked": "2026-12-31T15:53:49.901Z"
+    "lastChecked": "2027-01-01T16:15:18.015Z"
   },
   "klk": {
     "id": "klk",
@@ -33,7 +33,7 @@
     "currentPrice": 0,
     "prevPrice": 0,
     "promo": null,
-    "lastChecked": "2026-12-31T15:53:50.805Z"
+    "lastChecked": "2027-01-01T16:15:19.238Z"
   },
   "kettani": {
     "id": "kettani",
@@ -42,6 +42,6 @@
     "currentPrice": 0,
     "prevPrice": 0,
     "promo": null,
-    "lastChecked": "2026-12-31T15:53:51.511Z"
+    "lastChecked": "2027-01-01T16:15:20.197Z"
   }
 }
